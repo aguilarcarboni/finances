@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-03",
+  "updated_on": "2026-11-30",
   "timezone": "America/Costa_Rica",
   "notes": [
     "Only user-confirmed assignments belong here. Unlisted transactions remain unclassified.",
     "Match transaction-specific assignments by original date, exact merchant, original currency and amount; a transaction-specific assignment takes precedence over merchant inference.",
-    "Use only allowed_categories; ask before introducing a category. Gym is a service under Health and Fitness, not a separate category. Compass includes its administration charge and tolls."
+    "Use only allowed_categories; ask before introducing a category. Gym is a service under Health and Fitness, not a separate category. Compass includes its administration charge and tolls.",
+    "For merchant_rules, match_type prefix matches the original merchant prefix; a missing match_type uses the exact merchant. Transaction-specific confirmed assignments take precedence."
   ],
   "categories_without_allowance": [
     "Food",
@@ -322,6 +323,14 @@
       "category": "Subscriptions",
       "service": "Apple One",
       "confirmed_on": "2026-11-03"
+    },
+    {
+      "merchant": "SINPE TP",
+      "match_type": "prefix",
+      "category": "Transportation",
+      "service": "Bus fare",
+      "confirmed_on": "2026-11-16",
+      "note": "Owner confirmed all SINPE TP notices are bus fares. Apply to the original merchant prefix; a transaction-specific owner correction takes precedence. Preserved from Finance Preferences on 2026-11-30."
     }
   ],
   "allowed_categories": [
