@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-19",
+  "updated_on": "2026-11-30",
   "timezone": "America/Costa_Rica",
   "planning_currency": "USD",
   "report_currency": "CRC",
@@ -316,8 +316,8 @@
     "note": "Preserved from the Savings tab. Confirm before treating as an active commitment; no balance is implied."
   },
   "actuals_policy": {
-    "transaction_source": "Personal Gmail BAC label, read-only through the Finances plugin",
-    "confirmed_context_source": "Dated user confirmations retained in the invoking automation memory or current conversation",
+    "transaction_source": "Personal Data finances-check: verified personal Gmail BAC label, read-only",
+    "confirmed_context_source": "Dated owner-confirmed evidence in workflow Markdown under iCloud Codex/Logs/Finances or the current conversation; budget/payment rules remain in this GitHub file and categories in transaction_categories.json. Automation memory is only a pointer to the Logs checkpoint.",
     "note": "No actual payments or balances are established by this file. The old zero paid/saved defaults and randomized savings transactions are not actuals. Unknown amounts remain unknown; confirmed zero balances retain their dated evidence. Card balances are dated user-confirmed snapshots; schedules and payment plans do not establish actual payments.",
     "category_assignments_source": "transaction_categories.json: apply confirmed transaction assignments and merchant_rules before inference; use only allowed_categories.",
     "compass_statement_note": "User confirmed four DEBITO COMPASS statement items totaling CRC 6820 are Compass; individual dates and amounts were not retained in available evidence. Do not invent dates or double-count them against the assumed 6000."
