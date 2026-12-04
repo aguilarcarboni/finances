@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-04",
   "timezone": "America/Costa_Rica",
   "planning_currency": "USD",
   "report_currency": "CRC",
@@ -30,8 +30,10 @@
       "period": "first",
       "category": "Transportation",
       "name": "Transportation (bus, Uber, gas)",
-      "amount": "70.00",
-      "note": "Shared transportation allowance; bus and Uber currently, gas when applicable."
+      "amount": "77.77",
+      "note": "Fixed CRC allowance per paycheck for bus, Uber and gas. USD field is only a rounded compatibility value.",
+      "amount_crc": "35000.00",
+      "confirmed_on": "2026-12-04"
     },
     {
       "id": "first-fisioterapia",
@@ -60,21 +62,24 @@
       "period": "first",
       "category": "Subscriptions",
       "name": "Seguro BAC",
-      "amount": "3.00",
+      "amount": "4.44",
       "payment_evidence_policy": "assume_paid_each_period_unless_contrary_evidence",
-      "note": "User confirms statement SEGURO BELD CRC 1606.50 is this expense and asks it to be assumed paid; do not add the assumed amount again when a matching actual is present."
+      "note": "Fixed ₡2,000 per half-month, owner confirmed. USD field is a rounded compatibility value only. Use the payment-evidence policy; a matched charge or newer owner confirmation takes precedence.",
+      "billing_currency": "CRC",
+      "amount_crc": "2000.00",
+      "confirmed_on": "2026-12-04"
     },
     {
       "id": "first-racingline",
       "period": "first",
       "category": "Subscriptions",
       "name": "RacingLine",
-      "amount": "3.99",
+      "amount": "1.99",
       "payment_evidence_policy": "assume_paid_in_applicable_period_unless_contrary_evidence",
-      "note": "User corrected RacingLine to USD 3.99 monthly on November 19, 2026. Once monthly on the 4th; assumed paid in the first period unless contrary evidence. Not independently bank-confirmed.",
+      "note": "Monthly on the 4th per the current subscription listing. A scheduled charge is not proof of payment.",
       "payment_day": 4,
       "recurrence": "Monthly",
-      "confirmed_on": "2026-11-19"
+      "confirmed_on": "2026-12-04"
     },
     {
       "id": "first-admin-compass",
@@ -93,18 +98,22 @@
       "period": "second",
       "category": "Subscriptions",
       "name": "Seguro BAC",
-      "amount": "3.00",
+      "amount": "4.44",
       "payment_evidence_policy": "assume_paid_in_applicable_period_unless_contrary_evidence",
-      "confirmed_on": "2026-11-16",
-      "note": "Budgeted and assumed paid in this period per user; match any actual notice or statement before adding an assumption."
+      "confirmed_on": "2026-12-04",
+      "note": "Fixed ₡2,000 per half-month, owner confirmed. USD field is a rounded compatibility value only. Use the payment-evidence policy; a matched charge or newer owner confirmation takes precedence.",
+      "billing_currency": "CRC",
+      "amount_crc": "2000.00"
     },
     {
       "id": "second-gas",
       "period": "second",
       "category": "Transportation",
       "name": "Transportation (bus, Uber, gas)",
-      "amount": "70.00",
-      "note": "Shared transportation allowance; bus and Uber currently, gas when applicable."
+      "amount": "77.77",
+      "note": "Fixed CRC allowance per paycheck for bus, Uber and gas. USD field is only a rounded compatibility value.",
+      "amount_crc": "35000.00",
+      "confirmed_on": "2026-12-04"
     },
     {
       "id": "second-smartfit",
@@ -141,20 +150,17 @@
       "period": "second",
       "category": "Subscriptions",
       "name": "Apple One",
-      "amount": "26.94",
+      "amount": "16.95",
       "components": [
         {
-          "name": "Apple charge 1",
+          "name": "Apple One Family",
           "amount": "16.95",
-          "currency": "USD"
-        },
-        {
-          "name": "Apple charge 2",
-          "amount": "9.99",
           "currency": "USD"
         }
       ],
-      "confirmed_on": "2026-11-12"
+      "confirmed_on": "2026-12-04",
+      "payment_day": 26,
+      "recurrence": "Monthly"
     },
     {
       "id": "second-vision-mundial",
@@ -216,6 +222,38 @@
       "amount_crc": "40000.00",
       "note": "Debt repayment per paycheck; planned, not proof of payment. Do not add card repayments to purchase spending.",
       "confirmed_on": "2026-11-16"
+    },
+    {
+      "id": "first-chatgpt",
+      "period": "first",
+      "category": "Subscriptions",
+      "name": "ChatGPT Plus",
+      "amount": "20.00",
+      "recurrence": "Monthly",
+      "confirmed_on": "2026-12-04",
+      "note": "Resumed; first paycheck is a provisional budgeting allocation pending confirmation of billing date. Do not assume paid."
+    },
+    {
+      "id": "second-icloud-plus",
+      "period": "second",
+      "category": "Subscriptions",
+      "name": "iCloud+ 2 TB",
+      "amount": "9.99",
+      "payment_day": 26,
+      "recurrence": "Monthly",
+      "confirmed_on": "2026-12-04",
+      "note": "Separated from the former combined Apple budget line; do not count twice."
+    },
+    {
+      "id": "second-duolingo",
+      "period": "second",
+      "category": "Subscriptions",
+      "name": "Super Duolingo",
+      "amount": "11.99",
+      "payment_day": 17,
+      "recurrence": "Monthly",
+      "confirmed_on": "2026-12-04",
+      "note": "Active subscription listing; not payment evidence."
     }
   ],
   "rolling_expenses": [
@@ -237,13 +275,16 @@
       "category": "Health and Fitness",
       "name": "Limpieza Dental",
       "contribution_per_period": "0.00",
-      "target_amount": "40.00",
+      "target_amount": "44.44",
       "due_date": "2027-02-15",
       "recurrence": "Every 6 months",
       "due_date_status": "user_confirmed",
       "paused_contribution_per_period": "4.00",
       "contribution_status": "paused_by_user_2026-11-12",
-      "due_date_confirmed_on": "2026-11-12"
+      "due_date_confirmed_on": "2026-11-12",
+      "target_amount_crc": "20000.00",
+      "target_amount_crc_as_of": "2026-12-04",
+      "note": "Owner confirmed native CRC. USD field is a rounded compatibility value. Set-aside remains paused."
     },
     {
       "id": "marchamo",
@@ -337,8 +378,8 @@
   "scheduled_changes": [
     {
       "id": "insurance-deductible",
-      "effective_on": "2026-12-01",
-      "confirmed_on": "2026-11-19",
+      "effective_on": "2027-01-01",
+      "confirmed_on": "2026-12-04",
       "category": "Car Maintenance",
       "name": "Car repairs",
       "currency": "CRC",
@@ -348,7 +389,7 @@
         "second"
       ],
       "status": "future_planned",
-      "note": "User-confirmed repair debt CRC 300000, repaid at CRC 50000 each half-month starting December 1, 2026. The same recurring model continues in January and later months until repaid; no payments established by this plan. Separate from existing car debt CRC 75000 and card debt repayment CRC 50000 each paycheck.",
+      "note": "Plan starts January 2027 at CRC 50000 per half-month. Separate from regular car and card repayment. This is not evidence of payment or an early payoff.",
       "outstanding_amount_crc": "300000.00",
       "outstanding_as_of": "2026-11-19"
     },
@@ -397,7 +438,7 @@
         "amount": "371263.34"
       }
     ],
-    "note": "From December 2026 the recurring model includes CRC 10000 Visa debt repayment and CRC 40000 AMEX debt repayment per paycheck, plus separate CRC 30000 gym funding. User-confirmed aggregate card debt is CRC 450000 as of November 19, superseding the historical aggregate. The per-card balances remain dated November 16 snapshots, not a current split. Nine CRC 50000 installments cover CRC 450000 principal before interest, fees, or new charges; no payoff date or actual payment is established.",
+    "note": "From January 2027 the recurring model resumes and includes CRC 10000 Visa debt repayment and CRC 40000 AMEX debt repayment per paycheck, plus separate CRC 30000 gym funding. User-confirmed aggregate card debt is CRC 450000 as of November 19, superseding the historical aggregate. The per-card balances remain dated November 16 snapshots, not a current split. Nine CRC 50000 installments cover CRC 450000 principal before interest, fees, or new charges; no payoff date or actual payment is established. See the December-only plan override; it does not waive statement payments if due.",
     "gym_charge_schedule": {
       "amount": "60000.00",
       "currency": "CRC",
@@ -414,11 +455,6 @@
     "monthly_debt_repayment_crc": "100000.00"
   },
   "cancelled_subscriptions": [
-    {
-      "id": "first-chatgpt",
-      "confirmed_on": "2026-11-12",
-      "status": "cancelled_by_user"
-    },
     {
       "id": "first-ea-play-ps",
       "confirmed_on": "2026-11-12",
@@ -441,19 +477,44 @@
     "description": "Separate expenses account without a card, with payments and reimbursements handled from it. No account creation authorized or completed."
   },
   "reporting_preferences": {
-    "format": "Two paycheck tables, one per half-month, each with Budget and Actual Spending columns, every active category, each subscription and debt, known dates, budgeted payment total, salary and planned remainder. Show monthly totals, then ONE itemized proposed recurring-contributions section at the end covering both paychecks. Do not repeat identical contribution tables below each paycheck. Omit paused items. Show gym funding and Visa and AMEX repayments separately; CASA ALTU notices go in the gym row. Card repayment allocations are confirmed plans, not proof of payment.",
-    "currency_note": "Salary USD 1400 monthly; SwipTV, Seguro BAC, RacingLine, Apple and iRacing are USD as confirmed. Clarify currency of remaining legacy allowances before changing nominal amounts.",
+    "format": "For a budget request, use one table: item, first half budget, second half budget, first-half actual to date. Lead with ordinary income. Show total budgeted and total actual spent, unbudgeted Misc, planned room, actual room before unpaid bills, remaining commitments, and usable room. Below those rows show each sinking fund separately, its combined total, and the room remaining if the paused funds were activated. Keep mixed currencies on individual lines and separate one-time cash. For a full scheduled report also retain detailed period and monthly totals.",
+    "currency_note": "Show each amount in its native USD or CRC. Convert only for combined totals and remainder using a verified BAC rate; keep provisional amounts labeled. Do not convert a fixed CRC line from a legacy USD equivalent.",
     "salary_note": "User confirmed USD 1400 per month, planned as USD 700 in each half-month pay period.",
     "exchange_rate": "Use a freshly verified BAC Costa Rica compra rate for USD-to-CRC estimates; cite the dated source. Use venta when modeling CRC needed to buy USD. Preserve native CRC and transaction-specific settled amounts.",
-    "actual_spending": "Include BAC purchases and applicable assumed-paid car debt, Compass, Seguro BAC, RacingLine and Vision Mundial. Assume only once the applicable period has begun; label assumptions and avoid duplicates. Never add card repayment or gym funding on top of underlying purchases. Include BAC subtotal and exact coverage; report unresolved overlap.",
+    "actual_spending": "Distinguish booked or owner-confirmed cash, assumptions and pending commitments. Only show the per-paycheck gym set-aside in the cash budget, pending until funded; keep the underlying charge for the BAC reconciliation only. Count completed withdrawals once, preserve original dates for authorized cross-period allocations, and split payments without double counting. Keep repayments separate from purchases and reconcile actuals deduped against planned allocations.",
     "no_allowance_categories": [
       "Misc"
     ],
     "misc_detail": "List every Misc and uncategorized transaction in reviewed periods, including confirmed Misc; preserve user-confirmed classifications.",
     "future_targets": "Keep future target contributions outside the active budget. Show their illustrative contributions only once at the end in the separate proposal section; they are not approved or funded contributions.",
-    "scheduled_changes": "Apply scheduled_changes on or after each effective_on date. Car repairs add CRC 50000 to each half-month from December 1, 2026. SwipTV adds USD 3.99 once monthly in the first half from December 2026 onward. December and January use the same recurring model; do not add either change twice.",
+    "scheduled_changes": "Apply effective-dated changes and explicit dated plan overrides, not retrospective assumptions of payment. Marchamo substitution applies only in December 2026. Car-repair allocation begins January 2027. SwipTV stays once monthly from December 2026.",
     "budget_category_visibility": "Show Misc as Not budgeted in each half-month. Omit Food, Racing and Weed from budget tables per user confirmation November 19, 2026. Historical transaction classifications remain valid; this is a budget presentation change, not a reclassification or deletion of spending.",
     "actual_spending_column": "Always include Actual Spending beside Budget. For future-period forecasts show Not incurred yet, never zero or historical spending from another month. For current or elapsed periods use dated verified transaction coverage and label assumptions and gaps.",
-    "proposed_recurring_contributions": "Show ONE itemized section at the end with each future recurring cost, target date and amount, assumed remaining funding paychecks, and proposed contribution per paycheck. Identical contributions apply to both paychecks; list them once. State start date, funding-day assumptions, and any illustrative saved-balance assumption. Keep proposals outside budget totals and planned remainder until explicitly activated. Haircuts remain pay-when-needed and car wash remains paused."
-  }
+    "proposed_recurring_contributions": "Show steady recurring funding per paycheck first: annual costs divided by paychecks each year, with a separate one-time catch-up only if requested. Use financial-targets.json for the current illustration. Do not fund or change the active budget unless explicitly activated."
+  },
+  "dated_plan_overrides": [
+    {
+      "month": "2026-12",
+      "add_expenses": [
+        {
+          "id": "december-marchamo",
+          "name": "Marchamo",
+          "category": "Car Maintenance",
+          "currency": "CRC",
+          "amount_per_period": "100000.00",
+          "periods": [
+            "first",
+            "second"
+          ]
+        }
+      ],
+      "defer_expense_ids": [
+        "first-credit-card-debt-repayment",
+        "second-credit-card-debt-repayment",
+        "first-amex-payment",
+        "second-amex-payment"
+      ],
+      "note": "December only. Allocate Marchamo separately from the regular car debt. Required statement payments still apply if due. Starting January resume the recurring card allocation and start the repair allocation."
+    }
+  ]
 }

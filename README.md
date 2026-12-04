@@ -8,7 +8,7 @@ This repository stores the personal spending plan and paper IBKR portfolio strat
 
 ## Editing the budget
 
-Amounts and rates are decimal strings, for example `"700.00"`. Salary, regular expenses, and rolling targets use `planning_currency` (USD); the savings policy explicitly uses CRC. `planning_usd_to_crc_rate` is a planning assumption, not a bank settlement rate. Reports display CRC. Keep stable IDs when changing names or amounts.
+Amounts and rates are decimal strings, for example `"700.00"`. Salary, regular expenses, and rolling targets use `planning_currency` (USD); the savings policy explicitly uses CRC. `planning_usd_to_crc_rate` is a planning assumption, not a bank settlement rate. Reports keep each line in its original USD or CRC; use a dated rate only to combine totals and show what is left. Keep stable IDs when changing names or amounts.
 
 A regular expense may include `amount_crc` when the user confirms a fixed colón bill. This exact CRC amount takes precedence over converting its `amount`; `amount` remains a rounded USD planning equivalent. Preserve `amount_crc` when the exchange rate changes. Optional `payment_day` and `recurrence` record a confirmed monthly schedule, with `confirmed_on` dating that confirmation; they do not establish payment. A verified current rate can replace the planning rate with its date, source and buy/sell basis recorded in `planning_exchange_rate_evidence`. Use the current verified BAC compra rate for USD income converted to CRC; it remains a reference, not a verified bank settlement rate.
 
@@ -21,6 +21,8 @@ python3 scripts/check_budget.py
 ```
 
 The check validates structure, IDs, currencies, decimal amounts, dates, and savings shares, then prints planned totals and due-date review notices. You may pass another JSON file as its first argument. A past sample due date is a request to review the plan; it does not prove a bill is overdue. Recurrence text and due dates were copied without rescheduling them.
+
+Apply dated plan overrides only in their specified month. A plan is not evidence that a statement payment has been waived or paid. See [financial targets](financial-targets.json) for paused sinking-fund illustrations; keep optional reserves separate from the budget, and show each fund and the combined paycheck amount. The validation script prints the recurring base at the saved reference rate, not dated scenario totals.
 
 ## Actual spending and savings
 
